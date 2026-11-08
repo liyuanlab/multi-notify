@@ -1,0 +1,9 @@
+{
+  "_comment": "复制为 notify.json 后填写; enabled=false 的渠道会被跳过。不要把真实 notify.json 提交到 git。",
+  "_prefix": "",
+  "telegram": {"enabled": false, "token": "123456:ABC...", "chat_id": "123456789"},
+  "email": {"enabled": false, "smtp_host": "smtp.example.com", "port": 465, "ssl": true,
+            "user": "bot@example.com", "password": "app-password", "to": ["me@example.com"]},
+  "webhook": {"enabled": false, "format": "wecom", "url": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=..."},
+  "command": {"enabled": false, "cmd": ["notify-send", "{title}", "{text}"], "timeout": 60}
+}
