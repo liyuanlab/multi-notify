@@ -10,7 +10,7 @@ Send one message to Telegram, email, WeCom, ServerChan, PushPlus, Bark, a generi
 - **失败不抛异常**：定时任务里推送失败只记日志，不会把主任务拖死。返回 `{渠道: True/False/"skip"}`，自己决定要不要告警。
 - **只对网络错误重试**：连接重置、超时、DNS、5xx 等 5 秒、20 秒再试；4xx（参数错、key 失效）重试也没用，直接返回失败。
 - **Telegram 长消息分条**：按行拆分（默认最多 4 条），每条单独重试，第 3 条失败不会把前 2 条重发一遍造成重复。
-- **Markdown 渲染（可选）**：同目录放了 [tg-markdown](https://github.com/antares-liyuan/tg-markdown) 就把 `**粗体**`、标题、表格渲染成 Telegram 格式，被拒时自动退回纯文本；没有就按纯文本发。
+- **Markdown 渲染（可选）**：同目录放了 [tg-markdown](https://github.com/LiYuanLab/tg-markdown) 就把 `**粗体**`、标题、表格渲染成 Telegram 格式，被拒时自动退回纯文本；没有就按纯文本发。
 - **命令渠道不经 shell**：`cmd` 是参数列表，正文里有引号、`$` 也不会被解释。
 
 ## 用法
